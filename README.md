@@ -1,1 +1,0 @@
-# holkar-science-game
